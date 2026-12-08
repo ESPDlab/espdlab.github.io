@@ -173,7 +173,6 @@
       "venue": "IEEE Open Journal of the Industrial Electronics Society",
       "when": "Volume: 1, Page(s): 22 - 27, Feb. 2020",
       "authors": "Seung Jin Chang",
-      "jcr": "",
       "url": "https://ieeexplore.ieee.org/abstract/document/8998223"
     },
     {
@@ -206,7 +205,6 @@
       "venue": "Applied Sciences, MDPI",
       "when": "Volume: 7, Issue: 12, Page(s): 1306, Dec. 2017",
       "authors": "¹Seung Jin Chang, *Seung-Il Moon",
-      "jcr": "",
       "url": "https://www.mdpi.com/2076-3417/7/12/1306"
     },
     {
@@ -316,7 +314,6 @@
       "venue": "IFAC Proceedings Volumes, Elsevier",
       "when": "Volume: 46, Issue: 29, Page(s): 74 - 78, Jan. 2013",
       "authors": "Chun-Kwon Lee, David Lee Coats, Chun-Ku Lee, Seung-Jin Chang, Jin-Bae Park, Yong-June Shin",
-      "jcr": "",
       "url": "https://www.sciencedirect.com/science/article/pii/S1474667015343664"
     },
     {
@@ -327,7 +324,6 @@
       "venue": "Applied Sciences, MDPI",
       "when": "Volume: 16, Issue: 18, Article: 9308, Sep. 2026",
       "authors": "Gyeong Hwan Ji, Gu-Young Kwon, Hyun-Mo Seong, Seung Jin Chang",
-      "jcr": "",
       "url": "https://doi.org/10.3390/app16189308"
     },
     {
@@ -338,7 +334,6 @@
       "venue": "IEICE Electronics Express",
       "when": "Volume: 14, Issue: 5, 2017",
       "authors": "Seung Jin Chang, Jin Bae Park",
-      "jcr": "",
       "url": "https://doi.org/10.1587/elex.14.20161275"
     },
     {
@@ -349,7 +344,6 @@
       "venue": "전기학회논문지",
       "when": "vol. 75, no. 8, Aug. 2026",
       "authors": "류재현, 권구영, 이춘권, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.5370/kiee.2026.75.8.1899"
     },
     {
@@ -360,7 +354,6 @@
       "venue": "전기학회논문지",
       "when": "vol. 72, no. 6, Jun. 2023",
       "authors": "성현모, 심연섭, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.5370/kiee.2023.72.6.757"
     },
     {
@@ -371,7 +364,6 @@
       "venue": "전기학회논문지",
       "when": "vol. 75, no. 9, Sep. 2026",
       "authors": "홍창현, 홍동석, 정재철, 권구영, 이춘권, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.5370/kiee.2026.75.9.2192"
     },
     {
@@ -382,7 +374,6 @@
       "venue": "전기의세계 (대한전기학회지, 기고)",
       "when": "vol. 74, no. 12, Dec. 2025",
       "authors": "장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12492071"
     },
     {
@@ -393,7 +384,6 @@
       "venue": "전기학회논문지",
       "when": "vol. 72, no. 4, Apr. 2023",
       "authors": "권구영, 장승진, 이춘권",
-      "jcr": "",
       "url": "https://doi.org/10.5370/kiee.2023.72.4.566"
     },
     {
@@ -404,7 +394,6 @@
       "venue": "제어로봇시스템학회 논문지",
       "when": "vol. 19, no. 9, Sep. 2013",
       "authors": "장승진, 최윤호, 박진배",
-      "jcr": "",
       "url": "https://doi.org/10.5302/j.icros.2013.13.1888"
     },
     {
@@ -413,9 +402,7 @@
       "year": 2025,
       "title": "Development of AI-based Reflectometry for Multiple Series Arc Faults Localization in PV Systems",
       "venue": "2025 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
-      "when": "",
       "authors": "Jae-Hyun Ryu, Hyun-Mo Seong, Chun-Kwon Lee, Gu-Young Kwon, *Seung Jin Chang",
-      "jcr": "",
       "url": "https://ieeexplore.ieee.org/abstract/document/11079044"
     },
     {
@@ -424,9 +411,7 @@
       "year": 2025,
       "title": "Costas Array Reflectometry: A Novel Approach for Fault Localization in Cables Under Attenuation and Dispersion",
       "venue": "2025 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
-      "when": "",
       "authors": "Gu-Young Kwon, Seung Jin Chang, *Seon Hyeog Kim",
-      "jcr": "",
       "url": "https://ieeexplore.ieee.org/abstract/document/11079136"
     },
     {
@@ -435,9 +420,7 @@
       "year": 2024,
       "title": "Statistical Estimation of Propagation Constants Using Stepped-Frequency Waveform Reflectometry",
       "venue": "2024 10th International Conference on Condition Monitoring and Diagnosis (CMD)",
-      "when": "",
       "authors": "Hyun-Mo Seong, Chang Hyeon Hong, *Seung Jin Chang",
-      "jcr": "",
       "url": "https://ieeexplore.ieee.org/abstract/document/10766218"
     },
     {
@@ -446,9 +429,7 @@
       "year": 2024,
       "title": "Development of a Fault Localization Algorithm Based on SFWR Considering Propagation Velocity Changes with Propagation Distance",
       "venue": "2024 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
-      "when": "",
       "authors": "Hyun-Mo Seong, Yeon-Sub Sim, Chun-Kwon Lee, Gu-Young Kwon, *Seung Jin Chang",
-      "jcr": "",
       "url": "https://ieeexplore.ieee.org/abstract/document/10560690"
     },
     {
@@ -457,9 +438,7 @@
       "year": 2024,
       "title": "Development of a Multiple HFCT-Based Reflectometry System for Live Cable Diagnosis",
       "venue": "2024 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
-      "when": "",
       "authors": "Chang Hyeon Hong, Yeon-Sub Sim, Hyun-Mo Seong, Gu-Young Kwon, Chun-Kwon Lee, *Seung Jin Chang",
-      "jcr": "",
       "url": "https://ieeexplore.ieee.org/abstract/document/10560641"
     },
     {
@@ -470,7 +449,6 @@
       "venue": "2026년도 대한전기학회 하계학술대회",
       "when": "Jul. 2026",
       "authors": "성현모, 이춘권, 권구영, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12938760"
     },
     {
@@ -481,7 +459,6 @@
       "venue": "2026년도 대한전기학회 하계학술대회",
       "when": "Jul. 2026",
       "authors": "홍창현, 이춘권, 권구영, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12938743"
     },
     {
@@ -492,7 +469,6 @@
       "venue": "2026년도 대한전기학회 하계학술대회",
       "when": "Jul. 2026",
       "authors": "류재현, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12938750"
     },
     {
@@ -501,9 +477,7 @@
       "year": 2026,
       "title": "Phase-Based Artifact Removal in TFDR-Based Cable Diagnostics",
       "venue": "2026 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
-      "when": "",
       "authors": "Hyun-Mo Seong, Chun-Kwon Lee, Gu-Young Kwon, Seung Jin Chang",
-      "jcr": "",
       "url": "https://doi.org/10.1109/I2MTC66907.2026.11694864"
     },
     {
@@ -514,7 +488,6 @@
       "venue": "2026년도 한국에너지학회 춘계학술발표회",
       "when": "Apr. 2026",
       "authors": "장승진, 권구영, 이춘권",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12865128"
     },
     {
@@ -525,7 +498,6 @@
       "venue": "2025년도 대한전기학회 하계학술대회",
       "when": "Jul. 2025",
       "authors": "홍창현, 권구영, 이춘권, 성현모, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12351786"
     },
     {
@@ -536,7 +508,6 @@
       "venue": "2025년도 대한전기학회 하계학술대회",
       "when": "Jul. 2025",
       "authors": "류재현, 성현모, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12350779"
     },
     {
@@ -547,7 +518,6 @@
       "venue": "2025년도 대한전기학회 하계학술대회",
       "when": "Jul. 2025",
       "authors": "임희수, 권구영, 장승진, 이춘권",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12351981"
     },
     {
@@ -558,7 +528,6 @@
       "venue": "2025년도 대한전기학회 하계학술대회",
       "when": "Jul. 2025",
       "authors": "이주봉, 권구영, 장승진, 정종만, 이춘권",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12351774"
     },
     {
@@ -569,7 +538,6 @@
       "venue": "2025년도 대한전기학회 하계학술대회",
       "when": "Jul. 2025",
       "authors": "성현모, 이춘권, 권구영, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12351775"
     },
     {
@@ -580,7 +548,6 @@
       "venue": "2025년도 대한전기학회 하계학술대회",
       "when": "Jul. 2025",
       "authors": "박홍기, 김규동, 정기범, 장승진, 도윤미, 방수식",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12350773"
     },
     {
@@ -591,7 +558,6 @@
       "venue": "2024년도 한국조명·전기설비학회 추계학술대회",
       "when": "Nov. 2024",
       "authors": "정민호, 홍창현, 김덕겸, 황재성, 최정원, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12041712"
     },
     {
@@ -602,7 +568,6 @@
       "venue": "2024년도 대한전기학회 하계학술대회",
       "when": "Jul. 2024",
       "authors": "홍창현, 성현모, 류재현, 정채균, 이춘권, 권구영, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11916471"
     },
     {
@@ -613,7 +578,6 @@
       "venue": "2024년도 대한전기학회 하계학술대회",
       "when": "Jul. 2024",
       "authors": "류재현, 성현모, 홍창현, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11916405"
     },
     {
@@ -624,7 +588,6 @@
       "venue": "2024년도 대한전기학회 하계학술대회",
       "when": "Jul. 2024",
       "authors": "성현모, 홍창현, 류재현, 이춘권, 권구영, 정채균, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11917427"
     },
     {
@@ -635,7 +598,6 @@
       "venue": "2024년도 대한전기학회 하계학술대회",
       "when": "Jul. 2024",
       "authors": "임희수, 정종만, 권구영, 장승진, 이춘권",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11917586"
     },
     {
@@ -646,7 +608,6 @@
       "venue": "2023년도 대한전기학회 전기물성·응용부문회 추계학술대회",
       "when": "Oct. 2023",
       "authors": "심연섭, 권구영, 황재상, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11715112"
     },
     {
@@ -657,7 +618,6 @@
       "venue": "2023년도 대한전기학회 하계학술대회",
       "when": "Jul. 2023",
       "authors": "홍창현, 심연섭, 성현모, 박지수, 정종만, 강병권, 이춘권, 권구영, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11512116"
     },
     {
@@ -668,7 +628,6 @@
       "venue": "2023년도 대한전기학회 하계학술대회",
       "when": "Jul. 2023",
       "authors": "심연섭, 정종만, 방수식, 이종재, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11512865"
     },
     {
@@ -679,7 +638,6 @@
       "venue": "2023년도 대한전기학회 하계학술대회",
       "when": "Jul. 2023",
       "authors": "박지수, 심연섭, 권구영, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11512115"
     },
     {
@@ -690,7 +648,6 @@
       "venue": "2023년도 대한전기학회 하계학술대회",
       "when": "Jul. 2023",
       "authors": "성현모, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11512114"
     },
     {
@@ -701,7 +658,6 @@
       "venue": "2023년도 대한전기학회 하계학술대회",
       "when": "Jul. 2023",
       "authors": "장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11512858"
     },
     {
@@ -712,7 +668,6 @@
       "venue": "2023년도 대한전기학회 하계학술대회",
       "when": "Jul. 2023",
       "authors": "서인진, 이춘권, 권구영, 장승진, 고두학, 서영호, 강병권",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11513134"
     },
     {
@@ -723,7 +678,6 @@
       "venue": "2022년도 대한전기학회 하계학술대회",
       "when": "Jul. 2022",
       "authors": "성현모, 심연섭, 고주인, 유노아, 김덕겸, 홍창현, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11145154"
     },
     {
@@ -734,7 +688,6 @@
       "venue": "2022년도 대한전기학회 하계학술대회",
       "when": "Jul. 2022",
       "authors": "심연섭, 성현모, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11145915"
     },
     {
@@ -745,7 +698,6 @@
       "venue": "2021년도 대한전기학회 전기설비부문회 추계학술대회",
       "when": "Oct. 2021",
       "authors": "심연섭, 오근원, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10662214"
     },
     {
@@ -756,7 +708,6 @@
       "venue": "2021년도 대한전기학회 하계학술대회",
       "when": "Jul. 2021",
       "authors": "오근원, 심연섭, 황재상, 문성덕, 김태준, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10610342"
     },
     {
@@ -767,7 +718,6 @@
       "venue": "2016년도 대한전기학회 하계학술대회",
       "when": "Jul. 2016",
       "authors": "정문강, 신용준, 박진배, 장승진, 이춘권",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07012006"
     },
     {
@@ -778,7 +728,6 @@
       "venue": "2015년도 대한전기학회 하계학술대회",
       "when": "Jul. 2015",
       "authors": "방수식, 장승진, 이건석, 권구영, 이영호, 황민제, 손송호, 박기준, 신용준",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06510638"
     },
     {
@@ -789,7 +738,6 @@
       "venue": "2015년도 대한전기학회 하계학술대회",
       "when": "Jul. 2015",
       "authors": "김용환, 장승진, 김호준, 정문강, 한예진, 이형민, 서덕기, 손천명, 신용준",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE06511193"
     },
     {
@@ -798,9 +746,7 @@
       "year": 2013,
       "title": "Localization of the impedance discontinuities for nuclear control cable using instantaneous frequency estimation",
       "venue": "2013 13th International Conference on Control, Automation and Systems (ICCAS)",
-      "when": "",
       "authors": "Seung Jin Chang, Yoon Ho Choi, Yong-June Shin, Jin Bae Park",
-      "jcr": "",
       "url": "https://doi.org/10.1109/ICCAS.2013.6704148"
     },
     {
@@ -809,9 +755,7 @@
       "year": 2013,
       "title": "Detection of the impedance variation for nuclear control cable using time frequency domain reflectometry",
       "venue": "2013 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
-      "when": "",
       "authors": "Seung Jin Chang, Chun Ku Lee, Sin Ho Lee, Jin Bae Park",
-      "jcr": "",
       "url": "https://doi.org/10.1109/I2MTC.2013.6555400"
     },
     {
@@ -822,7 +766,6 @@
       "venue": "2012년도 대한전기학회 하계학술대회",
       "when": "Jul. 2012",
       "authors": "장승진, 이신호, 이춘구, 박진배",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01916053"
     },
     {
@@ -833,7 +776,6 @@
       "venue": "2011년도 대한전기학회 하계학술대회",
       "when": "Jul. 2011",
       "authors": "장승진, 이신호, 이춘구, 박진배",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01776295"
     },
     {
@@ -844,7 +786,6 @@
       "venue": "2011년도 대한전기학회 하계학술대회",
       "when": "Jul. 2011",
       "authors": "이신호, 이춘구, 박진배, 곽기석, 장승진",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01776277"
     },
     {
@@ -855,7 +796,6 @@
       "venue": "2010년도 대한전기학회 하계학술대회",
       "when": "Jul. 2010",
       "authors": "장승진, 이재영, 박진배, 최윤호",
-      "jcr": "",
       "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE01534607"
     },
     {
@@ -866,7 +806,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2024-0115375 · 2024년 08월",
       "authors": "장승진, 성현모",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020240115375"
     },
     {
@@ -877,7 +816,6 @@
       "venue": "국내 출원",
       "when": "10-2023-0156568 · 2023년 11월",
       "authors": "이춘권, 권구영, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020230156568"
     },
     {
@@ -888,7 +826,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2023-0169373 · 2023년 11월",
       "authors": "장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020230169373"
     },
     {
@@ -899,7 +836,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2023-0107536 · 2023년 08월",
       "authors": "장승진, 성현모, 심연섭",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020230107536"
     },
     {
@@ -910,7 +846,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2021-0049404 · 2021년 04월",
       "authors": "장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020210049404"
     },
     {
@@ -921,7 +856,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2020-0119793 · 2020년 09월",
       "authors": "고철원, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020200119793"
     },
     {
@@ -932,7 +866,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2019-0081896 · 2019년 07월",
       "authors": "장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020190081896"
     },
     {
@@ -943,7 +876,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2017-0068476 · 2017년 06월",
       "authors": "신용준, 박진배, 이춘권, 권구영, 장승진, 정문강",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020170068476"
     },
     {
@@ -954,7 +886,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2017-0059334 · 2017년 05월",
       "authors": "신용준, 권구영, 이춘권, 이건석, 이영호, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020170059334"
     },
     {
@@ -965,7 +896,6 @@
       "venue": "국내 출원 등록",
       "when": "10-2014-0142078 · 2014년 10월",
       "authors": "박진배, 신용준, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020140142078"
     },
     {
@@ -976,8 +906,18 @@
       "venue": "국내 출원 등록",
       "when": "10-2014-0140937 · 2014년 10월",
       "authors": "박진배, 신용준, 이춘구, 장승진",
-      "jcr": "",
       "url": "https://doi.org/10.8080/1020140140937"
+    },
+    {
+      "kind": "journal",
+      "region": "intl",
+      "year": 2026,
+      "title": "Multi-Node Reflectometry for Fault Diagnosis in Branched and Looped Cable Networks via Distance-Guided Graph Attention",
+      "venue": "IEEE Transactions on Instrumentation and Measurement",
+      "when": "Early Access (2026)",
+      "authors": "Hyung Jun Jung, ¹Seung Jin Chang, Gu-Young Kwon, ",
+      "jcr": "5.6%",
+      "url": "https://ieeexplore.ieee.org/document/11831231"
     }
   ]
 }
