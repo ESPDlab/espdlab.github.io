@@ -4,6 +4,17 @@
       "kind": "journal",
       "region": "intl",
       "year": 2026,
+      "title": "Multi-Node Reflectometry for Fault Diagnosis in Branched and Looped Cable Networks via Distance-Guided Graph Attention",
+      "venue": "IEEE Transactions on Instrumentation and Measurement",
+      "when": "Early Access (2026)",
+      "authors": "Hyung Jun Jung, ¹Seung Jin Chang, Gu-Young Kwon, ",
+      "jcr": "5.6%",
+      "url": "https://ieeexplore.ieee.org/document/11831231"
+    },
+    {
+      "kind": "journal",
+      "region": "intl",
+      "year": 2026,
       "title": "A Self-Calibration Method for Reference Signal Restoration under Termination-Induced Overlap in Reflectometry Blind Spots",
       "venue": "IEEE Sensors Journal",
       "when": "Early Access (2026)",
@@ -907,17 +918,6 @@
       "when": "10-2014-0140937 · 2014년 10월",
       "authors": "박진배, 신용준, 이춘구, 장승진",
       "url": "https://doi.org/10.8080/1020140140937"
-    },
-    {
-      "kind": "journal",
-      "region": "intl",
-      "year": 2026,
-      "title": "Multi-Node Reflectometry for Fault Diagnosis in Branched and Looped Cable Networks via Distance-Guided Graph Attention",
-      "venue": "IEEE Transactions on Instrumentation and Measurement",
-      "when": "Early Access (2026)",
-      "authors": "Hyung Jun Jung, ¹Seung Jin Chang, Gu-Young Kwon, ",
-      "jcr": "5.6%",
-      "url": "https://ieeexplore.ieee.org/document/11831231"
     }
   ]
 }
