@@ -4,6 +4,26 @@
       "kind": "journal",
       "region": "intl",
       "year": 2026,
+      "title": "3-D Electromagnetic Analysis of HFCT-Based Reflectometry in HTS Cables Under Two Cooling States",
+      "venue": "IEEE Transactions on Applied Superconductivity",
+      "when": "Accpeted",
+      "authors": "Chang Hyeon Hong, *Seung Jin Chang",
+      "jcr": "74.1"
+    },
+    {
+      "kind": "journal",
+      "region": "intl",
+      "year": 2026,
+      "title": "Response-Adaptive Reflectometry for Measuring the Frequency Dependence of Cable Attenuation",
+      "venue": "IEEE Transactions on Instrumentation & Measurement",
+      "when": "Accepted",
+      "authors": "Chun-Kwon Lee, Ju-Bong Lee, *Seung Jin Chang, Gu-Young Kwon",
+      "jcr": "5.6%"
+    },
+    {
+      "kind": "journal",
+      "region": "intl",
+      "year": 2026,
       "title": "Multi-Node Reflectometry for Fault Diagnosis in Branched and Looped Cable Networks via Distance-Guided Graph Attention",
       "venue": "IEEE Transactions on Instrumentation and Measurement",
       "when": "Early Access (2026)",
@@ -918,26 +938,6 @@
       "when": "10-2014-0140937 · 2014년 10월",
       "authors": "박진배, 신용준, 이춘구, 장승진",
       "url": "https://doi.org/10.8080/1020140140937"
-    },
-    {
-      "kind": "journal",
-      "region": "intl",
-      "year": 2026,
-      "title": "Response-Adaptive Reflectometry for Measuring the Frequency Dependence of Cable Attenuation",
-      "venue": "IEEE Transactions on Instrumentation & Measurement",
-      "when": "Accepted",
-      "authors": "Chun-Kwon Lee, Ju-Bong Lee, *Seung Jin Chang, Gu-Young Kwon",
-      "jcr": "5.6%"
-    },
-    {
-      "kind": "journal",
-      "region": "intl",
-      "year": 2026,
-      "title": "3-D Electromagnetic Analysis of HFCT-Based Reflectometry in HTS Cables Under Two Cooling States",
-      "venue": "IEEE Transactions on Applied Superconductivity",
-      "when": "Accpeted",
-      "authors": "Chang Hyeon Hong, *Seung Jin Chang",
-      "jcr": "74.1"
     }
   ]
 }
